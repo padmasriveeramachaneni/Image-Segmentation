@@ -1,0 +1,20 @@
+Prompts used for the Gemini test images, one per image.
+
+01.png: Realistic photo inside a busy antique repair shop with cluttered shelves: a technician leaning over a workbench, three wooden dining chairs stacked upside down against the wall, a small brass carriage clock tucked on a crowded shelf, and a vintage hatchback visible through the misty shop window.
+02.png: Realistic photo of a rainy bus depot forecourt at dusk: two mechanics walking past wet puddles, a red compact car partially hidden behind a steel pillar, a folding camp chair resting on the roof of a tool cabinet, and a backlit circular clock mounted high under the canopy.
+03.png: Realistic photo taken from a mezzanine balcony looking straight down into a sunlit university foyer: students crossing the tiled floor, a ring of wire-frame cafe chairs around low tables, a compact electric car displayed indoors on a promotional plinth, and a dark round wall clock beside the lift doors.
+04.png: Realistic photo of a roadside tyre-fitting bay with open shutters: a blue estate car raised tilted on a hydraulic ramp with two wheels removed, a customer perched on a tall bar chair by the counter, a mechanic crouching by the axle, and a dusty battery wall clock above the compressor.
+05.png: Realistic photo of an abandoned greenhouse reclaimed by climbing ivy: a rusted wooden garden chair hanging suspended by rope from a roof beam, a gardener standing in the doorway, a mossy vintage wall clock propped upright on a potting bench, and a parked white saloon car outside the cracked glass.
+06.png: Realistic photo of a crowded airport baggage claim hall: travellers pulling suitcases, a row of linked metal waiting chairs in the foreground, a tiny wall clock partially occluded by a hanging departure board, and an airport shuttle car seen through the glass facade.
+07.png: Crisp vector editorial illustration in muted teal, ochre, and charcoal with sharp geometric shadows: a commuter sitting on a cantilevered chair at an outdoor tram stop, a yellow taxi car passing behind a glass shelter, and a slender pole clock rising against tower blocks.
+08.png: Thick impasto oil painting with visible palette-knife strokes of an autumn courtyard market: shoppers gathered in coats, mismatched cafe chairs scattered on cobblestones, a dark green coupe parked under an archway, and a weathered turret clock on the brick gable.
+09.png: Vintage risograph print in two overlapping inks (cobalt blue and vermilion red) on cream paper: a musician seated on a high stool chair playing cello beside a parked microcar, with a large round station clock hanging crookedly overhead.
+10.png: Cubist abstract painting made of intersecting tilted planes and bold contours where you can still recognise a standing figure, a wooden chair tilted sideways, the front half of a car, and a fragmented circular clock face.
+
+What the images show where they differ from the prompt:
+Image 01: Two chairs stacked (only the top one upside down) instead of three; several other clocks also on the shelves.
+Image 03: Camera looks down at an angle rather than straight down; all four classes present.
+Image 05: White car is small and distant, seen through the open doorway rather than through cracked glass.
+Image 06: Shuttle vehicle outside is a bus, not a car; only small distant airport vehicles besides it; tiny clock is not hidden by the board.
+Image 07: The seat reads as a shelter bench seat more than a cantilevered chair, mostly covered by the sitter; taxi is beside the shelter, not behind its glass.
+Image 09: Scene sits inside a thin hand-drawn frame line with wide cream paper margins left and right (a border); stool is a plain backless stool; all classes present.
